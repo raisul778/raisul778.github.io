@@ -1,0 +1,254 @@
+/* Basic Reset and Typography */
+ body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Bangladeshi Flag Colors + Professional Blue */
+    --color-green: #006a4e; /* Deep Green - Primary */
+    --color-red: #f42a41;   /* Red - Accent/CTA */
+    --color-dark: #333333;  /* Dark Text/Footer */
+    --color-light: #ffffff; /* Light Background */
+    --color-grey: #f4f4f4;  /* Section Background */
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--color-dark);
+    background-color: var(--color-light);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-red);
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.5em;
+    color: var(--color-dark);
+}
+
+/* Utility Classes */
+.btn-primary {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: var(--color-red);
+    color: var(--color-light) !important;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #d11e33; /* Slightly darker red */
+}
+
+/*  HEADER & NAVIGATION */
+.main-header {
+    background-color: white;
+    color: var(--color-dark);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--color-green);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--color-green);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.main-nav a {
+    color: var(--color-dark);
+    font-weight: 500;
+    padding: 5px 0;
+}
+
+.main-nav .btn-cta {
+    background-color: var(--color-green);
+    color: var(--color-light) !important;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.main-nav .btn-cta:hover {
+    background-color: #00563e; /* Darker green */
+}
+
+/* == HERO SECTION == */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1600x600?text=Dhaka+Skyline+Background'); / Placeholder image /
+    background-size: cover;
+    background-position: center;
+    color: var(--color-light);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: var(--color-light);
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* == GENERAL SECTIONS == */
+section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.services {
+    background-color: var(--color-grey);
+}
+
+.about {
+    background-color: var(--color-light);
+}
+
+/* Services Grid */
+.service-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.service-item {
+    background-color: var(--color-light);
+    border: 1px solid #ddd;
+    border-top: 5px solid var(--color-green);
+    padding: 30px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* About Text */
+.about-text {
+    max-width: 800px;
+    margin: 20px auto 0;
+    font-size: 1.1em;
+}
+
+/* == CONTACT FORM == */
+.contact {
+    background-color: var(--color-green);
+    color: var(--color-light);
+}
+
+.contact h2 {
+    color: var(--color-light);
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    width: 100%;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .btn-primary {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+}
+
+/*== FOOTER == */
+.main-footer {
+    background-color: var(--color-dark);
+    color: #b0b0b0;
+    padding: 30px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9em;
+}
+
+.footer-info p {
+    margin-bottom: 5px;
+}
+
+.social-links a {
+    color: var(--color-light);
+    margin-left: 10px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 10px;
+        color: #ffffff;
+    }
+    .hero h1 {
+        font-size: 2em;
+    }
+    .service-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .service-item {
+        width: 90%;
+        max-width: 400px;
+    }
+    .main-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+li{
+    color: #ffffff;
+}
